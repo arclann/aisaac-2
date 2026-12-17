@@ -14,8 +14,6 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1639509771
 | **[AIsaacBrain_companion.zip](https://github.com/arclann/aisaac-2/releases/latest/download/AIsaacBrain_companion.zip)** | Companion app for Windows (optional) — needed only for the LLM Brain mode. Comes with a ready-to-use `config.json` and `INICIAR.bat`. |
 | **[AIsaacBrain.exe](https://github.com/arclann/aisaac-2/releases/latest/download/AIsaacBrain.exe)** | The companion executable alone, if you prefer to set up your own config. |
 | **[aisaac_2_mod.zip](https://github.com/arclann/aisaac-2/releases/latest/download/aisaac_2_mod.zip)** | The full AIsaac 2.0 mod, if you don't use the Steam Workshop. |
-| [AIsaac2_preview_1024.png](https://github.com/arclann/aisaac-2/releases/latest/download/AIsaac2_preview_1024.png) | Cover art (1024×1024). |
-| [AIsaac2_preview_512.jpg](https://github.com/arclann/aisaac-2/releases/latest/download/AIsaac2_preview_512.jpg) | Cover art (512×512, same as `previewpic.jpg`). |
 
 The mod is **completely playable offline** — the companion is only needed for the LLM Brain.
 
