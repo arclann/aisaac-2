@@ -1,5 +1,25 @@
 # Changelog — AIsaac 2.0
 
+## 2.13.0 — 2026-12-18
+
+### English
+
+**New**
+- **Quick orders for the AI:**
+  - **Y** — tells the AI to pick up the collectible item in the current room. It heads straight for the pedestal closest to you, ignoring "leave good items for humans", skip-quality and similar rules for that item (useful when you want the bot to grab something it would normally leave behind).
+  - **U** — forces the AI to use its charged active item right now (great for using the D6 on a room with two pedestals).
+- Orders also work through the console: `aisaacordem pegar` and `aisaacordem ativo` (aliases `pick`/`item`, `active`/`use`).
+- Orders are temporary: they end when the item is grabbed, when you change rooms/floors/runs, or after 15 seconds. Console feedback is localized in all 7 languages.
+
+### Português (Brasil)
+
+**Novo**
+- **Ordens rápidas para a IA:**
+  - **Y** — manda a IA pegar o item (coletável) da sala atual. Ela vai direto no pedestal mais perto de você, ignorando as regras de "deixar itens bons para humanos", pular qualidade e similares para aquele item (útil quando você quer que o bot pegue algo que ele normalmente deixaria para trás).
+  - **U** — força a IA a usar o item ativo carregado na hora (perfeito para usar o D6 numa sala com dois pedestais).
+- As ordens também funcionam pelo console: `aisaacordem pegar` e `aisaacordem ativo` (aliases `pick`/`item`, `active`/`use`).
+- As ordens são temporárias: acabam quando o item é pego, ao trocar de sala/andar/run ou depois de 15 segundos. O retorno no console está traduzido nos 7 idiomas.
+
 ## 2.12.0 — 2026-12-18
 
 ### English

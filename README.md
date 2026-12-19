@@ -38,6 +38,11 @@ Open **Mod Config Menu → Player AI**:
 
 Play a run. The AI plays for you, explores, dodges, shoots, picks up items and talks. Without the companion it uses the built-in offline AI and offline speech lines (including little stories about Isaac's past).
 
+**Quick orders for the AI:**
+- **Y** — tell the AI to pick up the item in the current room (it goes for the pedestal closest to you, even if it would normally leave that item behind).
+- **U** — tell the AI to use its charged active item right now (for example, using the D6 on a room with two pedestals).
+- You can also use the console: `aisaacordem pegar` or `aisaacordem ativo`. Orders are temporary and end when the item is grabbed, when you change rooms/floors, or after 15 seconds.
+
 ### 3. Optional: turn on the LLM Brain
 1. Download **AIsaacBrain_companion.zip** and extract it to a folder like `C:\AIsaacBrain`.
 2. Double-click **INICIAR.bat** (or run `AIsaacBrain.exe run --config config.json` in a terminal) and leave the window open while playing.
@@ -71,6 +76,11 @@ Abra o **Mod Config Menu → Player AI**:
 - **Speech opacity:** 100% até 40%
 
 Jogue normalmente. A IA controla o personagem, explora, desvia, atira, pega itens e fala. Sem o companion ela usa a IA offline e as falas offline já embutidas no mod (incluindo historinhas sobre o passado do Isaac).
+
+**Ordens rápidas para a IA:**
+- **Y** — manda a IA pegar o item da sala atual (ela vai no pedestal mais perto de você, mesmo que normalmente deixaria aquele item para trás).
+- **U** — manda a IA usar o item ativo carregado na hora (por exemplo, usar o D6 numa sala com dois pedestais).
+- Também dá pelo console: `aisaacordem pegar` ou `aisaacordem ativo`. As ordens são temporárias: acabam quando o item é pego, ao trocar de sala/andar ou depois de 15 segundos.
 
 ### 3. Opcional: ligar o LLM Brain
 1. Baixe o **AIsaacBrain_companion.zip** e extraia para uma pasta fixa, por exemplo `C:\AIsaacBrain`.
